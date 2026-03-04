@@ -1,0 +1,120 @@
+{
+  "sponsors": {
+    "title": "Sponsorship & Partners",
+    "support": "Our Supporter",
+    "partner": "Our Partners",
+    "network": "Our Networks",
+    "sponsors": "Our sponsors",
+    "ctaTitle": "Next could be you",
+    "ctaSubtitle": "Partner with us!"
+  },
+
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Feel free and don't hesitate to contact us!"
+  },
+
+  "departments": {
+    "current": "Current Members",
+    "honorary": "Honorary Members",
+    "executive": "Executive Board",
+    "liaison": "Liaison",
+    "pr": "Public Relations",
+    "events": "Events",
+    "accounting": "Accounting",
+    "documents": "Documentation",
+    "it": "IT Support",
+    "alumni": "Former Members"
+  },
+  
+  "positions": {
+  "president": "President",
+  "vice_president": "Vice President",
+  "secretary": "Secretary",
+  "advisor": "Advisor",
+  "head_prefix": "Head of"
+},
+
+  "members": {
+    "empty": "No members in this department"
+  },
+
+  "events": {
+    "title": "Events",
+    "viewAsCalendar": "view as calendar",
+    "loading": "Loading events...",
+    "error": "Failed to load events",
+    "empty": "No events available",
+    "notFound": "Event Not Found",
+    "loadingEvent": "Loading event...",
+    "errorEvent": "Failed to load event",
+    "sponsors": "Sponsors",
+    "details": "Event Details",
+    "photos": "Event Photos",
+    "register": "Register to join event",
+    "status": {
+      "ended": "Ended",
+      "closed": "Closed",
+      "open": "Open"
+    }
+  },
+  "scholarships": {
+    "title": "Scholarships",
+    "subtitle": "Scholarship Information for Thai Students",
+
+    "benefits": "Benefits",
+    "deadline": "Deadline",
+    "eligibility": "Eligibility",
+    "monthlyAllowance": "Monthly Allowance",
+    "learnMore": "Learn More",
+
+    "disclaimer": "Disclaimer",
+    "disclaimerText": "Scholarship information may change. Please verify the latest information from the official website of each scholarship.",
+
+    "contactQuestion": "For additional information or inquiries",
+    "contactUs": "Contact Us",
+
+    "loading": "Loading...",
+    "error": "Please try again later",
+    "noResults": "No scholarships match your filters. Try adjusting your criteria.",
+    "clearFilters": "Clear Filters",
+
+    "filters": {
+      "all": "All",
+      "fundingType": "Funding Type",
+      "studyLevel": "Study Level",
+      "fieldOfStudy": "Field of Study",
+      "provider": "Provider Type"
+    },
+
+    "fundingTypes": {
+      "full-tuition": "Full Tuition",
+      "partial-tuition": "Partial Tuition",
+      "merit-based": "Merit Based",
+      "need-based": "Need Based"
+    },
+
+    "studyLevels": {
+      "undergraduate": "Undergraduate",
+      "graduate": "Graduate",
+      "masters": "Master's",
+      "phd": "PhD",
+      "all-levels": "All Levels"
+    },
+
+    "fieldTypes": {
+      "all-fields": "All Fields",
+      "science": "Science & Engineering",
+      "arts": "Arts & Humanities",
+      "business": "Business",
+      "medicine": "Medicine"
+    },
+
+    "types": {
+      "government": "Government",
+      "university": "University",
+      "private": "Private",
+      "organization": "Organization"
+    }
+  }
+}
